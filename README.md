@@ -4,7 +4,7 @@
 
 <p align="center">一张宣纸，一首诗，字上带拼音。给孩子读诗，给自己温诗。</p>
 
-<p align="center"><a href="https://ttnan.github.io/yinshi/"><b>打开吟诗 → ttnan.github.io/yinshi</b></a></p>
+<p align="center"><a href="https://ttnan.github.io/yinshi/"><b>打开吟诗 → ttnan.github.io/yinshi</b></a> · <a href="https://www.yinshi.loc.cc/">备用地址 →</a></p>
 
 <p align="center"><img src="docs/screenshots/desktop.webp" width="860" alt="宽屏：左侧作者生平，中间带拼音的诗笺，右侧诗意与赏析"></p>
 
